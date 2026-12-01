@@ -192,7 +192,9 @@ def parse_pdf(url, name):
 
       classes = []
 
-      with pdfplumber.open(tmp.name) as pdf:
+      # Read the open file directly to avoid Windows file locking.
+      tmp.seek(0)
+      with pdfplumber.open(tmp) as pdf:
         for page in pdf.pages:
           tables = page.extract_tables()
 
