@@ -18,6 +18,11 @@ export interface UseThemeAnimationReturn {
   setTheme: (theme: "light" | "dark" | "system") => void;
 }
 
+/**
+ * Uses the native View Transition API when available. CSS transitions are
+ * disabled by the provider while the theme class changes, avoiding a second
+ * animation pass over every component.
+ */
 export const useThemeAnimation = (
   options?: UseThemeAnimationOptions,
 ): UseThemeAnimationReturn => {
