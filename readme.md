@@ -15,7 +15,7 @@
 
 ## ¿Qué es y qué NO es este proyecto?
 
-**BeeTeacher** es una evolución directa de la arquitectura de [DICIS-Tracker](https://github.com/moraxh/DICIS-Tracker/tree/main). Combina un directorio interactivo de tutores académicos (`#DICIS`, `#TutorPar` y `#Externo`) con el detector de **salones vacíos en tiempo real** a partir de los horarios oficiales publicados por [CAECIS UG](http://www.caecis.ugto.mx/caecis/pages/horarios.aspx), además de integrar una **Agenda Semanal estudiantil/docente** y una **Bitácora de Asistencia** para el programa institucional de *Asesorías Entre Pares (Beca de Comunidad Universitaria UG)*.
+**BeeTeacher**  Combina un directorio interactivo de tutores académicos (`#DICIS`, `#TutorPar` y `#Externo`) con el detector de **salones vacíos en tiempo real** a partir de los horarios oficiales publicados por [CAECIS UG](http://www.caecis.ugto.mx/caecis/pages/horarios.aspx), además de integrar una **Agenda Semanal estudiantil/docente** y una **Bitácora de Asistencia** para el programa institucional de *Asesorías Entre Pares (Beca de Comunidad Universitaria UG)*.
 
 * **Qué SÍ es:** Una herramienta comunitaria, rápida, instalable como aplicación móvil (PWA) y de **costo operativo \$0**, donde los tutores se dan de alta mediante **Google Forms** verificados, sus perfiles se sincronizan en tiempo real desde **Google Sheets (CSV)** y los estudiantes agendan asesorías en un clic vía **WhatsApp** o **Correo Institucional (`@ugto.mx`)** viendo qué aulas están desocupadas en ese mismo bloque horario.
 
